@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "AlgoVision"
+description = "An interactive algorithm-learning workspace for exploring sorting, searching, graph algorithms, and data structures through accurate step-by-step visualizations, explanations, and practice."
+version = "1.0.0"
+id = "artifacts/algovision"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22607
+
+[services.development]
+run = "pnpm --filter @workspace/algovision run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/algovision", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/algovision/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22607"
+BASE_PATH = "/"
