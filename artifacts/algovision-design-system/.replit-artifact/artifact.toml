@@ -1,0 +1,19 @@
+kind = "design-system"
+previewPath = "/algovision-design-system/"
+title = "AlgoVision Design System"
+description = "A reusable component library and light/dark token system extracted from AlgoVision’s interactive algorithm-learning app."
+version = "1.0.0"
+id = "artifacts/algovision-design-system"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/algovision-design-system/" ]
+localPort = 20506
+
+[services.development]
+run = "pnpm --filter @workspace/algovision-design-system run dev"
+
+[services.env]
+PORT = "20506"
+BASE_PATH = "/algovision-design-system/"
