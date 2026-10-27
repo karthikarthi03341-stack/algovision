@@ -27,6 +27,12 @@ const NavigationLinkDemo = lazyPage(() =>
     ({ NavigationLinkDemo }) => NavigationLinkDemo,
   ),
 );
+const PageTitleDemo = lazyPage(() =>
+  import('./demos/page-title').then(({ PageTitleDemo }) => PageTitleDemo),
+);
+const EmptyStateDemo = lazyPage(() =>
+  import('./demos/empty-state').then(({ EmptyStateDemo }) => EmptyStateDemo),
+);
 
 export type PreviewEntry = {
   id: string;
@@ -139,6 +145,23 @@ export const NAV_GROUPS: NavGroup[] = [
         name: 'Navigation links',
         description: 'Sidebar links and their current-page state.',
         Page: NavigationLinkDemo,
+      },
+    ],
+  },
+  {
+    name: 'Content',
+    entries: [
+      {
+        id: 'page-title',
+        name: 'Page titles',
+        description: 'Eyebrow, display heading, supporting copy, and optional action.',
+        Page: PageTitleDemo,
+      },
+      {
+        id: 'empty-state',
+        name: 'Empty states',
+        description: 'Concise empty-state copy and a consumer-provided action.',
+        Page: EmptyStateDemo,
       },
     ],
   },

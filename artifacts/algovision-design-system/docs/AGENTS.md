@@ -14,9 +14,8 @@ on it and import its theme and components directly.
 - `src/generated/tokens.tsx` — GENERATED hex token object, the package's `.` and
   `./tokens` entry. Mobile (Expo) and other platforms import this.
 - `public/favicon.svg` — GENERATED app icon from `tokens.json` + the title.
-- `src/components/ui/` — the initial shadcn scaffold, exported as
-  `./components/*`. This source-backed system replaces the stock library with the
-  AlgoVision families tracked in `docs/references/component-inventory.md`.
+- `src/components/ui/` — the source-backed AlgoVision component families tracked
+  in `docs/references/component-inventory.md`, exported as `./components/*`.
 - `src/lib/` (`cn`) and `src/hooks/` — exported as `./lib/*` and `./hooks/*`.
 - `src/App.tsx` — the entry point for the living style guide.
 - `src/preview/DesignSystemBrowser.tsx` — the persistent grouped navigation,

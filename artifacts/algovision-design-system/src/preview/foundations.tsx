@@ -3,7 +3,10 @@ import { Button } from '../components/ui/button';
 import { Field } from '../components/ui/field';
 import { NavigationLink } from '../components/ui/navigation-link';
 import { Panel } from '../components/ui/panel';
+import { PageTitle } from '../components/ui/page-title';
+import { EmptyState } from '../components/ui/empty-state';
 import { Guidelines } from './parts';
+import { ArrowRight } from 'lucide-react';
 
 const CORE_SWATCHES = [
   { name: 'Primary', className: 'bg-primary' },
@@ -51,6 +54,18 @@ function Swatch({
 export function OverviewPage() {
   return (
     <div className="space-y-5">
+      <PageTitle
+        kicker="AlgoVision / design system"
+        title="Learn the shape of it"
+        description="A reusable visual toolkit extracted from AlgoVision’s interactive algorithm-learning app."
+        action={
+          <Button variant="primary" asChild>
+            <a href="#components">
+              Browse components <ArrowRight size={14} />
+            </a>
+          </Button>
+        }
+      />
       <Panel className="p-5">
         <h2 className="eyebrow">Core palette</h2>
         <div className="mt-4 grid grid-cols-3 gap-3">
@@ -120,6 +135,21 @@ export function OverviewPage() {
               text: 'Use the monospace eyebrow for section context, not long descriptions.',
             },
           ]}
+        />
+      </Panel>
+
+      <Panel className="p-5">
+        <h2 className="eyebrow mb-3">Reusable empty state</h2>
+        <EmptyState
+          title="No saved topics yet"
+          description="The empty-state pattern keeps the next useful action clear."
+          action={
+            <Button asChild>
+              <a href="#library">
+                Explore topics <ArrowRight size={13} />
+              </a>
+            </Button>
+          }
         />
       </Panel>
     </div>
