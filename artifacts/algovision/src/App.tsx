@@ -3,7 +3,7 @@ import { Route, Switch, Link, useLocation } from 'wouter';
 import {
   Activity, ArrowDown, ArrowLeft, ArrowRight, ArrowUp, BarChart3, Bookmark,
   BookOpen, Check, ChevronDown, CircleHelp, Clock3, Code2, Compass, GitBranch,
-  Layers3, ListFilter, Menu, Moon, Play, Plus, RotateCcw, Search, SkipBack,
+  Github, Layers3, ListFilter, Menu, Moon, Play, Plus, RotateCcw, Search, SkipBack,
   SkipForward, SlidersHorizontal, Sparkles, Sun, Target, Trophy, X, Zap,
 } from 'lucide-react';
 import { buildSortTrace, buildSearchTrace, isSorted, type SortId, type SortFrame, type SearchId, type SearchFrame } from './algorithms';
@@ -84,6 +84,7 @@ function App() {
       <div className="side-foot" style={{marginTop:'auto',padding:'15px 12px 0',borderTop:'1px solid hsl(var(--sidebar-border))'}}>
         <div style={{fontSize:11,color:'hsl(var(--sidebar-foreground)/.5)',marginBottom:10}}>A calmer way to crack the code.</div>
         <Link href="/about" className="nav-link" style={{paddingLeft:0,fontSize:12}}><CircleHelp size={15}/><span className="nav-label">About AlgoVision</span></Link>
+        <a href="https://github.com/karthikarthi03341-stack" target="_blank" rel="noopener noreferrer" className="nav-link" aria-label="GitHub profile" title="GitHub profile" style={{paddingLeft:0,fontSize:12}}><Github size={15}/><span className="nav-label">GitHub profile</span></a>
       </div>
     </aside>
     <main className="main-area">

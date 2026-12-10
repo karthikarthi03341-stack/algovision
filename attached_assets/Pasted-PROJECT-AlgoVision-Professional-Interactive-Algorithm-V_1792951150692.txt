@@ -1,0 +1,1183 @@
+PROJECT: AlgoVision — Professional Interactive Algorithm Visualizer
+
+Act as a senior full-stack developer, UI/UX designer, and computer science educator. Build a complete, production-quality educational web application named AlgoVision.
+
+The application must help students learn algorithms and data structures through accurate, interactive, step-by-step visualizations.
+
+IMPORTANT: Build the actual working application inside the Replit workspace. Create the required files, implement the functionality, run the application, inspect errors, and fix issues. Do not merely provide a plan, code snippets, or a static UI mockup.
+
+1. TECHNOLOGY STACK
+
+Use the following stack:
+
+Frontend: React with TypeScript.
+
+Build tool: Vite.
+
+Styling: Tailwind CSS, with reusable UI components.
+
+Icons: Lucide React.
+
+Charts and visualizations: SVG, CSS, and React components as appropriate.
+
+State management: React hooks and reusable custom hooks.
+
+Routing: React Router.
+
+Persistence: localStorage for theme preferences and lightweight user progress.
+
+Testing: Vitest and React Testing Library where practical.
+
+Use compatible package versions and configure the project correctly.
+
+Run the application using Replit's supported development workflow. Use an appropriate development command such as npm run dev.
+
+Do not require an external AI API, paid API, or database for the core visualization features.
+
+2. PROJECT VISION
+
+Product name: AlgoVision
+
+Tagline: "Understand Algorithms. See Every Step."
+
+Mission:
+Transform difficult algorithms into easy-to-understand visual experiences.
+
+Target audience:
+
+College students.
+
+Computer science beginners.
+
+Students preparing for coding interviews.
+
+Developers who want to understand algorithm behavior.
+
+Educators demonstrating data structures and algorithms.
+
+The website should feel like a premium developer tool combined with an interactive learning platform.
+
+3. DESIGN SYSTEM
+
+Create an exceptional, modern, professional interface inspired by premium developer dashboards and coding education products.
+
+Color palette:
+
+Main background: #0B1020.
+
+Secondary background: #10182A.
+
+Card background: #151F33.
+
+Borders: #283449.
+
+Primary purple: #8B5CF6.
+
+Accent cyan: #22D3EE.
+
+Success green: #22C55E.
+
+Warning amber: #F59E0B.
+
+Main text: #F8FAFC.
+
+Secondary text: #94A3B8.
+
+Error: #F87171.
+
+Typography:
+
+Use a clean modern sans-serif font.
+
+Use a monospace font for pseudocode and code examples.
+
+Establish a clear heading and text hierarchy.
+
+Visual style:
+
+Premium dark theme.
+
+Subtle gradients.
+
+Thin, elegant borders.
+
+Rounded cards.
+
+Clear spacing.
+
+Lightweight transitions.
+
+Soft shadows.
+
+Minimal visual clutter.
+
+Consistent iconography.
+
+Smooth responsive layouts.
+
+Avoid excessive neon effects, oversized text, unnecessary glassmorphism, and distracting animations.
+
+Make the design visually impressive while keeping the algorithm workspace readable.
+
+Add an accessible light/dark theme toggle.
+
+Respect reduced-motion preferences.
+
+4. APPLICATION LAYOUT
+
+Create a shared application layout containing:
+
+A. TOP NAVIGATION BAR
+
+AlgoVision logo and brand.
+
+Home.
+
+Visualizer.
+
+Algorithm Library.
+
+Learn.
+
+About.
+
+Global algorithm search.
+
+Theme toggle.
+
+Optional profile menu for local learning preferences.
+
+Make the navigation responsive, with a mobile menu on smaller screens.
+
+B. GLOBAL SIDEBAR
+
+Overview.
+
+Sorting.
+
+Searching.
+
+Graph Algorithms.
+
+Data Structures.
+
+Complexity Analysis.
+
+Learning Center.
+
+Bookmarks or Recently Viewed.
+
+Show icons, clear active states, and collapsible navigation if appropriate.
+
+C. MAIN CONTENT
+Render the selected page inside the shared layout.
+
+D. FOOTER
+Include links to Home, Visualizer, Algorithm Library, Learn, About, and project information.
+
+All navigation links must work.
+
+5. HOMEPAGE
+
+Build a polished landing page with a strong visual identity.
+
+Hero section:
+
+Small label:
+"INTERACTIVE ALGORITHM LEARNING"
+
+Main heading:
+"Understand Algorithms. See Every Step."
+
+Description:
+"Explore sorting, searching, graph algorithms, and data structures through real-time visualizations. Learn the logic behind every operation."
+
+Primary button:
+"Start Visualizing"
+
+Secondary button:
+"Explore Algorithms"
+
+The primary button must navigate to the visualizer. The secondary button must navigate to the algorithm library.
+
+Add a live visual preview of animated sorting bars or an interactive graph.
+
+Include these sections:
+
+Featured Algorithms.
+
+Explore by Category.
+
+How AlgoVision Works.
+
+Why Learn Visually?
+
+Recently Explored Algorithms.
+
+Learning Center Preview.
+
+Final call to action.
+
+Footer.
+
+Show four category cards:
+
+Sorting Algorithms.
+
+Searching Algorithms.
+
+Graph Algorithms.
+
+Data Structures.
+
+Each card must link to the relevant working section.
+
+Do not use generic stock imagery as a substitute for real algorithm visualizations.
+
+6. ALGORITHM VISUALIZER WORKSPACE
+
+ature of the application.
+
+Create a professional three-panel workspace.
+
+LEFT PANEL — ALGORITHM SELECTOR
+
+Search algorithms.
+
+Group algorithms by category.
+
+Display the active algorithm.
+
+Show difficulty levels.
+
+Show short descriptions.
+
+Allow users to switch algorithms.
+
+CENTER PANEL — VISUALIZATION
+
+Large visual canvas.
+
+Algorithm-specific graphics.
+
+Playback controls.
+
+Step progress indicator.
+
+Input controls.
+
+Operation statistics.
+
+RIGHT PANEL — LEARNING INSPECTOR
+
+Algorithm description.
+
+Current operation.
+
+Highlighted pseudocode.
+
+Time complexity.
+
+Space complexity.
+
+Current state information.
+
+Beginner-friendly explanation.
+
+Allow the right panel to collapse. On mobile, stack panels vertically and keep playback controls accessible.
+
+Use responsive grid layouts rather than fixed-width panels.
+
+7. CORE ALGORITHM ENGINE
+
+Create a reusable, accurate visualization engine.
+
+The visualizer must use real algorithm implementations rather than random animations.
+
+Represent algorithms as deterministic sequences of operations or snapshots, whichever is most reliable for the implementation.
+
+The engine should support:
+
+Initial state.
+
+Current state.
+
+Step history.
+
+Current step index.
+
+Next step.
+
+Previous step.
+
+Play.
+
+Pause.
+
+Reset.
+
+Restart.
+
+Playback speed.
+
+Completion detection.
+
+Essential requirements:
+
+Next Step advances by exactly one defined algorithm operation.
+
+Previous Step restores the exact previous state, including visual indicators and relevant statistics.
+
+Play advances automatically.
+
+Pause stops playback reliably.
+
+Reset returns to the original input and clears counters.
+
+Restart begins from the first operation.
+
+Changing the speed during playback must work.
+
+Starting playback repeatedly must not create duplicate timers.
+
+Switching algorithms must clean up timers and incompatible state.
+
+Prevent state changes after the component has been unmounted.
+
+Correctly handle an algorithm with zero or one operation.
+
+Show the completion state at the correct time.
+
+Speed presets:
+
+0.25x
+
+0.5x
+
+1x
+
+2x
+
+4x
+
+Provide a keyboard-accessible control bar.
+
+Use clear disabled states when a control is unavailable.
+
+8. SORTING ALGORITHMS
+
+Implement all six algorithms:
+
+Bubble Sort.
+
+Selection Sort.
+
+Insertion Sort.
+
+Merge Sort.
+
+Quick Sort.
+
+Heap Sort.
+
+Use a vertical bar visualization for sorting.
+
+Each bar must represent the actual array element. Bar height should scale proportionally to its value without allowing negative values to break the layout. Display numeric labels.
+
+Use accessible visual distinctions for:
+
+Current comparison.
+
+Active element.
+
+Swapping elements.
+
+Pivot.
+
+Sorted elements.
+
+Merging elements.
+
+Also use outlines, labels, patterns, or other visual indicators where appropriate so important states are not communicated through color alone.
+
+Add input controls:
+
+Generate Random Array.
+
+Custom comma-separated array.
+
+Array size from 5 to 100.
+
+Sorting order: Ascending or Descending.
+
+Reset Array.
+
+Generate New Array.
+
+Validate input and provide friendly messages.
+
+Custom arrays must support duplicate values, zero, and negative integers.
+
+Algorithm-specific behavior:
+
+Bubble Sort must animate adjacent comparisons and swaps.
+
+Selection Sort must show the selected minimum or maximum candidate.
+
+Insertion Sort must show the key and shifts.
+
+Merge Sort must show splitting and merging.
+
+Quick Sort must show pivot selection and partitioning.
+
+Heap Sort must show heap structure changes or clearly represent heap operations within the bar visualization.
+
+Display accurate:
+
+Comparison count.
+
+Swap or movement count, clearly defining what is counted.
+
+Current operation.
+
+Current step.
+
+Total number of recorded steps.
+
+Explain each operation in simple English.
+
+Do not mark an element sorted before it is actually in its final position.
+
+All algorithms must produce correct results in both ascending and descending modes.
+
+9. SEARCHING ALGORITHMS
+
+Implement:
+
+A. Linear Search.
+B. Binary Search.
+
+Input controls:
+
+Custom array.
+
+Target value.
+
+Generate sample array.
+
+Reset.
+
+Play and step controls.
+
+Linear Search:
+
+Highlight the current index.
+
+Show the current value.
+
+Indicate visited and unvisited elements.
+
+Stop when a matching target is found or the array is exhausted.
+
+Binary Search:
+
+Display low, middle, and high pointers.
+
+Animate midpoint calculations.
+
+Highlight eliminated ranges.
+
+Show each comparison.
+
+Display the correct final result.
+
+Binary Search must operate on a sorted array.
+
+If the array is unsorted, clearly explain the requirement and offer a "Sort Array" action. Preserve the target value when sorting.
+
+Handle duplicate values consistently and explain which occurrence is returned.
+
+Support negative targets, zero, duplicate elements, empty input validation, and missing targets.
+
+Display accurate comparison counts and a clear success or not-found message.
+
+10. GRAPH ALGORITHMS
+
+Implement:
+
+Breadth-First Search (BFS).
+
+Depth-First Search (DFS).
+
+Dijkstra's Shortest Path Algorithm.
+
+Visual representation:
+
+SVG canvas.
+
+Nodes represented by circles.
+
+Edges represented by connecting lines.
+
+Labels for nodes.
+
+Edge weights when relevant.
+
+Features:
+
+Prebuilt sample graphs.
+
+Select a starting node.
+
+Select a destination node for shortest-path searches.
+
+Show current node.
+
+Highlight visited nodes.
+
+Highlight active edges.
+
+Show traversal order.
+
+Animate queue operations for BFS.
+
+Animate stack or recursive exploration for DFS.
+
+Display distance updates for Dijkstra.
+
+Highlight the reconstructed shortest path.
+
+Display a useful explanation of each step.
+
+For Dijkstra:
+
+Support weighted graphs with non-negative edge weights.
+
+Reject negative weights with a helpful explanation.
+
+Display tentative distances and the chosen predecessor.
+
+Clearly handle unreachable destination nodes.
+
+Make sure visual edge states remain consistent with the underlying graph.
+
+Allow users to reset the graph and replay the algorithm.
+
+If interactive graph editing is implemented, provide working controls to add nodes and edges and validate weights. Do not add decorative graph editing controls that do nothing.
+
+11. DATA STRUCTURE VISUALIZATIONS
+
+Implement interactive versions of:
+
+A. Stack
+
+Push.
+
+Pop.
+
+Peek.
+
+Clear.
+
+B. Queue
+
+Enqueue.
+
+Dequeue.
+
+Front.
+
+Clear.
+
+C. Singly Linked List
+
+Insert at beginning.
+
+Insert at end.
+
+Insert at position.
+
+Delete by value or position.
+
+Search.
+
+Clear.
+
+D. Binary Search Tree
+
+Insert.
+
+Search.
+
+Delete.
+
+Inorder traversal.
+
+Preorder traversal.
+
+Postorder traversal.
+
+Reset tree.
+
+Use accurate graphical representations:
+
+Stack elements arranged vertically.
+
+Queue elements arranged in order with front and rear indicators.
+
+Linked-list nodes connected with arrows.
+
+Tree nodes connected through edges and positioned to communicate the hierarchy.
+
+For each operation:
+
+Show an input field or appropriate control.
+
+Validate invalid operations.
+
+Animate the relevant structural change.
+
+Display the resulting state.
+
+Explain the operation.
+
+Show friendly messages for empty structures and duplicate values.
+
+Define consistent Binary Search Tree duplicate handling, such as ignoring duplicate insertions with a friendly message.
+
+Ensure deletion preserves Binary Search Tree ordering.
+
+12. PSEUDOCODE AND CODE EXPLANATION
+
+Create a reusable pseudocode panel.
+
+For each implemented algorithm, provide:
+
+Algorithm name.
+
+Simple explanation.
+
+Pseudocode.
+
+Example input.
+
+Expected output.
+
+Best-case complexity where applicable.
+
+Average-case complexity where applicable.
+
+Worst-case complexity where applicable.
+
+Space complexity.
+
+Common use cases.
+
+Common beginner mistakes.
+
+Highlight the pseudocode line associated with the current operation.
+
+Highlight only the line that actually corresponds to the current operation, or use multiple highlights when a step logically requires it.
+
+Display an operation explanation such as:
+"Compare the values at indices 2 and 3. Since the left value is greater, swap their positions."
+
+Keep educational explanations synchronized with the algorithm's actual state.
+
+Include a Show/Hide Explanation control.
+
+Never show hardcoded step descriptions that contradict execution.
+
+13. ALGORITHM LIBRARY
+
+Build a searchable algorithm library.
+
+Each card must show:
+
+Algorithm name.
+
+Category.
+
+Short description.
+
+Difficulty level.
+
+Time complexity summary.
+
+A Start Visualizing button.
+
+Filters:
+
+All.
+
+Sorting.
+
+Searching.
+
+Graph Algorithms.
+
+Data Structures.
+
+Beginner.
+
+Intermediate.
+
+Advanced.
+
+Add instant search and clear empty states.
+
+Every available card must open the correct implementation.
+
+Do not advertise algorithms as implemented until their actual visualizations work.
+
+14. LEARNING CENTER
+
+Create a learning section that teaches:
+
+What algorithms are.
+
+Data structures fundamentals.
+
+Big O notation.
+
+Time complexity.
+
+Space complexity.
+
+Arrays.
+
+Linked lists.
+
+Stacks.
+
+Queues.
+
+Trees.
+
+Graphs.
+
+Sorting.
+
+Searching.
+
+Graph traversal.
+
+Shortest-path algorithms.
+
+Each topic should include:
+
+A simple introduction.
+
+Key concepts.
+
+A short example.
+
+Pseudocode when relevant.
+
+Complexity information when relevant.
+
+A link to the associated visualization.
+
+Small practice questions.
+
+Add a basic quiz experience with multiple-choice questions, immediate feedback, and explanations.
+
+Track quiz answers accurately.
+
+15. COMPLEXITY ANALYSIS PAGE
+
+Create an educational Big O page.
+
+Explain:
+
+O(1)
+
+O(log n)
+
+O(n)
+
+O(n log n)
+
+O(n²)
+
+O(2ⁿ)
+
+Provide a simple interactive graph or diagram illustrating how growth rates compare as input size increases.
+
+Label axes and curves clearly.
+
+Use correct mathematical relationships. Avoid implying that theoretical complexity predicts the exact execution time of every real program.
+
+Include practical algorithm examples for the different growth rates.
+
+16. DASHBOARD AND PERSISTENT PREFERENCES
+
+Create a lightweight learning dashboard without requiring a login.
+
+Use localStorage to preserve where appropriate:
+
+Theme preference.
+
+Recently explored algorithms.
+
+Bookmarked algorithms.
+
+Completed learning topics.
+
+Quiz progress.
+
+Simple learning statistics.
+
+Include:
+
+Recently viewed.
+
+Saved algorithms.
+
+Learning progress.
+
+Continue Learning links.
+
+Keep stored data accurate and avoid fabricating achievements.
+
+Include a way to clear locally saved progress.
+
+Handle unavailable or invalid localStorage data safely.
+
+17. SEARCH AND KEYBOARD ACCESSIBILITY
+
+Implement functional global search.
+
+Search results should include algorithms and learning topics.
+
+Support:
+
+Instant filtering.
+
+Keyboard navigation.
+
+Clear query action.
+
+Helpful no-results feedback.
+
+Correct navigation to a selected result.
+
+Accessibility requirements:
+
+Use semantic HTML.
+
+Add labels to inputs.
+
+Add accessible names to icon-only buttons.
+
+Use visible keyboard focus.
+
+Support appropriate keyboard interactions.
+
+Provide readable color contrast.
+
+Use reduced-motion settings where applicable.
+
+Avoid communicating critical states through color alone.
+
+Announce important completion or error messages appropriately.
+
+18. ERROR HANDLING AND EDGE CASES
+
+Handle:
+
+Invalid user inputs.
+
+Empty arrays.
+
+Single-element arrays.
+
+Duplicate values.
+
+Negative numbers.
+
+Zero.
+
+Extremely large input values within sensible limits.
+
+Search targets that are not present.
+
+Empty stacks and queues.
+
+Missing graph paths.
+
+Invalid edge weights.
+
+Repeated rapid clicks.
+
+Algorithm switching during playback.
+
+Reset while an animation is running.
+
+Browser refresh.
+
+Missing or malformed saved preferences.
+
+Show understandable error messages.
+
+Do not crash the application when invalid data is supplied.
+
+Never execute arbitrary user-provided code using eval or an equivalent mechanism.
+
+19. CODE ORGANIZATION
+
+Keep code modular and maintainable.
+
+Suggested structure:
+
+src/
+components/
+layout/
+Navbar.tsx
+Sidebar.tsx
+Footer.tsx
+common/
+Button.tsx
+SearchInput.tsx
+ThemeToggle.tsx
+ComplexityBadge.tsx
+visualizer/
+VisualizerLayout.tsx
+PlaybackControls.tsx
+ArrayBars.tsx
+PseudocodePanel.tsx
+StepExplanation.tsx
+StatisticsPanel.tsx
+algorithms/
+sorting/
+bubbleSort.ts
+selectionSort.ts
+insertionSort.ts
+mergeSort.ts
+quickSort.ts
+heapSort.ts
+searching/
+linearSearch.ts
+binarySearch.ts
+graphs/
+bfs.ts
+dfs.ts
+dijkstra.ts
+structures/
+stack.ts
+queue.ts
+linkedList.ts
+binarySearchTree.ts
+hooks/
+usePlayback.ts
+useTheme.ts
+useLocalStorage.ts
+pages/
+HomePage.tsx
+VisualizerPage.tsx
+AlgorithmLibraryPage.tsx
+LearnPage.tsx
+ComplexityPage.tsx
+DashboardPage.tsx
+AboutPage.tsx
+types/
+algorithm.ts
+graph.ts
+visualizer.ts
+utils/
+validation.ts
+complexity.ts
+App.tsx
+main.tsx
+
+Adjust the structure where necessary, but preserve clear separation between algorithm logic, visualization state, and UI components.
+
+Avoid putting the entire application into one large component.
+
+Create shared types and reusable UI components.
+
+Use clear function names and add comments where they help beginners understand important logic.
+
+20. TESTING REQUIREMENTS
+
+Write and run tests for core algorithm correctness.
+
+Sorting tests:
+
+Already sorted input.
+
+Reverse-sorted input.
+
+Duplicate values.
+
+Negative values.
+
+Zero.
+
+Single-element input.
+
+Ascending and descending output.
+
+Searching tests:
+
+First element found.
+
+Last element found.
+
+Missing target.
+
+Duplicate targets.
+
+Empty-array handling.
+
+Binary Search on sorted input.
+
+Graph tests:
+
+Valid BFS traversal.
+
+Valid DFS traversal.
+
+Dijkstra with weighted edges.
+
+Multiple equal-length paths.
+
+Unreachable destinations.
+
+Rejection of negative edge weights.
+
+Data structure tests:
+
+Stack push and pop.
+
+Queue enqueue and dequeue.
+
+Linked-list insert and delete.
+
+Binary Search Tree insertion, traversal, search, and deletion.
+
+Playback tests where practical:
+
+Next step.
+
+Previous step.
+
+Pause.
+
+Resume.
+
+Reset.
+
+Playback completion.
+
+Avoiding overlapping timers.
+
+Add UI tests for important controls and error messages where reasonable.
+
+21. FINAL VERIFICATION
+
+Before finishing:
+
+Install the required dependencies.
+
+Start the development server.
+
+Confirm the website loads correctly in Replit's preview.
+
+Check the browser console and terminal for errors.
+
+Fix TypeScript errors and broken imports.
+
+Test the homepage and navigation.
+
+Test each implemented algorithm.
+
+Verify the actual displayed states match algorithm execution.
+
+Verify responsive layout on desktop and mobile widths.
+
+Confirm that no visible button is intentionally left nonfunctional.
+
+Do not hide errors or silence them just to make the application appear complete.
+
+If a feature cannot be completed, clearly report it rather than pretending it works.
+
+22. IMPLEMENTATION PRIORITY
+
+Implement the project in phases while keeping the application runnable.
+
+Phase 1:
+
+Project setup.
+
+Design system.
+
+Navigation.
+
+Homepage.
+
+Fully functional Bubble Sort visualizer.
+
+Correct Play, Pause, Next Step, Previous Step, Reset, speed controls, statistics, and pseudocode highlighting.
+
+Phase 2:
+
+Remaining sorting algorithms.
+
+Linear Search.
+
+Binary Search.
+
+Algorithm library.
+
+Phase 3:
+
+BFS.
+
+DFS.
+
+Dijkstra.
+
+Stack.
+
+Queue.
+
+Linked List.
+
+Binary Search Tree.
+
+Phase 4:
+
+Learning center.
+
+Complexity analysis.
+
+Dashboard.
+
+Bookmarks.
+
+Theme persistence.
+
+Additional testing and polishing.
+
+Keep all existing working features intact as you expand the application.
+
+FINAL INSTRUCTION
+
+Start implementing the application directly in the Replit workspace now.
+
+Do not stop after creating the homepage. Build and verify the functional Bubble Sort visualizer first, then complete the remaining phases.
+
+At the end, provide:
+
+A summary of completed features.
+
+Instructions for running the project.
+
+A list of tests performed.
+
+Any known limitations or unfinished features.
+
+The final result must be a polished, functional, responsive educational application named AlgoVision, with accurate algorithm logic and genuinely interactive visualizations.
+
+Make the visualizer the main fe
